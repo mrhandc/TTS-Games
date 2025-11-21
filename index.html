@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTS Negara 20 Level</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Outline&family=Cabin:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-container">
+        <div class="beach-overlay"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1 class="crossword-title">CROSSWORD</h1>
+            <p class="subtitle" id="level-display">Level 1</p> 
+        </header>
+
+        <div class="controls">
+            <div class="level-selector-box" style="display: none" >
+                <label for="level-select">Pilih Level:</label>
+                <select id="level-select"></select>
+            </div>
+            
+            <button id="check-answer" class="btn-check">Cek Jawaban 🤔</button>
+            <button id="give-clue" class="btn-clue">Petunjuk 🔍</button>
+            <button id="reset-game" class="btn-reset">Reset (Layout Acak) 🔃</button>
+            <button id="next-level" class="btn-next" style="display: none;">Lanjut Level 🚀</button> 
+        </div>
+
+        <div class="clues-grid">
+            <div class="clues-box">
+                <h2>➡️ Mendatar (Across)</h2>
+                <ul id="across-clues"></ul>
+            </div>
+            <div class="clues-box">
+                <h2>⬇️ Menurun (Down)</h2>
+                <ul id="down-clues"></ul>
+            </div>
+        </div>
+
+        <div id="crossword-grid" class="crossword-grid"></div>
+    </div>
+
+    <div id="clue-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <p id="modal-clue-text"></p>
+        </div>
+    </div>
+
+    <audio id="correct-sound" src="correct.mp3" preload="auto"></audio>
+    <audio id="wrong-sound" src="wrong.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
